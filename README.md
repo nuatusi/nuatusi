@@ -8,8 +8,6 @@
 - 💬 Ask me about Oracle Database, ERP Implementaion and IT Project Management
 - 📫 Join me: <div>
               https://www.linkedin.com/in/nuatusi/ </div>
-              <div>
-              https://twitter.com/nua_tusi/ </div>
               
 <!--
 **nuatusi/nuatusi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
