@@ -2,9 +2,9 @@
 ## I'm Nasir Uddin Ahamed
 
 - 🔭 I’m currently working as a Team Lead/Sr. Project Manager for Oracle, ERP Implementation and IT Projects
-- 🌱 I’m currently working with Oracke Apex, Java, PHP, JavaScripts
+- 🌱 I’m currently working with Oracke Apex, Python, PHP, Java, JavaScripts
 - 👯 I’m looking to collaborate on ERP Implementation
-- 🤔 I’m looking for help with expert developers
+- 🤔 I’m looking for help with expert IT Industry Leaders
 - 💬 Ask me about Oracle Database, ERP Implementaion and IT Project Management
 - 📫 Join me: <div>
               https://www.linkedin.com/in/nuatusi/ </div>
